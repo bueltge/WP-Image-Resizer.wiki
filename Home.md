@@ -1,0 +1,1 @@
+Welcome to the Aqua-Resizer wiki!
