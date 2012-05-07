@@ -18,8 +18,8 @@ Default: none
 Default: none
 
 ### `$height`
-(integer)(optional) - The height you want the image to be resized into. If this is not supplied, WordPress will an optimum height with dependency on the $crop settings.
-Default: null/false
+(integer)(optional) - The height you want the image to be resized into. If this is not supplied, WordPress will calculate the optimum height with dependency on the $crop settings.
+Default: null
 
 ### `$crop`
 (boolean)(optional) - Choose whether to crop the image (TRUE), or only rescale the image to the required size (FALSE).
