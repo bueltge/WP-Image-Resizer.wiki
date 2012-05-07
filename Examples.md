@@ -68,7 +68,7 @@ $logo_img = $data['logo_img']; //get the original logo url
 $logo_w = $data['logo_width']; ////
 $logo_h = $data['logo_height']; // user defined width & height
 $crop = false; //resize but retain proportions
-$single = true; //return array
+$single = false; //return array
 
 $logo = aq_resize($logo, $logo_w, $logo_h, $crop, $single);
 
