@@ -8,25 +8,25 @@ If you have issues, questions and feedbacks, please use the [Issues](https://git
 ```
 
 ## Parameters
-### `$url`
+#### `$url`
 
 (str)(required) - The image URL you want to resize/crop. Note: Must be uploaded through WordPress.
 Default: none
 
-### `$width`
-(integer)(required) - The width you want the image to be resized into.
+#### `$width`
+(integer)(required) - The width to be resized into in pixels.
 Default: none
 
-### `$height`
-(integer)(optional) - The height you want the image to be resized into. If this is not supplied, WordPress will calculate the optimum height with dependency on the $crop settings.
+#### `$height`
+(integer)(optional) - The height to be resized into in pixels.
 Default: null
 
-### `$crop`
-(boolean)(optional) - Choose whether to crop the image (TRUE), or only rescale the image to the required size (FALSE).
+#### `$crop`
+(boolean)(optional) - Crop the image or not. False - Soft proportional crop mode ; True - Hard crop mode..
 Default: false
 
-### `$single`
-(boolean)(optional) - This will return an array containing url, width, and height if set to true. Otherwise, the function will just return a string containing the url of the cropped image.
+#### `$single`
+(boolean)(optional) True - Return an array containing url, width, and height. False - return url.
 Default: false
 
 ## Return
