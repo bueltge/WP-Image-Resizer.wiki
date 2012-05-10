@@ -76,8 +76,8 @@ $logo = aq_resize($logo, $logo_w, $logo_h, $crop, $single);
 
 <?php if($logo) : ?>
 
-<div id="logo" style="width:<?php echo $logo['width'] ?>px;height:<?php echo $logo['height'] ?>px">
-	<img src="<?php echo $logo['url'] ?>" width="<?php echo $logo['width'] ?>" height="<?php echo $logo['height'] ?>"/>
+<div id="logo" style="width:<?php echo $logo[1] ?>px;height:<?php echo $logo[2] ?>px">
+	<img src="<?php echo $logo[0] ?>" width="<?php echo $logo[1] ?>" height="<?php echo $logo[2] ?>"/>
 </div>
 
 <?php endif; ?>
