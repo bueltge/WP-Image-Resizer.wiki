@@ -1,6 +1,9 @@
-Welcome to the Aqua-Resizer wiki!
+Welcome to the WordPress Image Resizer wiki!
 
-If you have issues, questions and feedbacks, please use the [Issues](https://github.com/sy4mil/Aqua-Resizer/issues) page of this git. :)
+If you have issues, questions and feedbacks, please use the [Issues](https://github.com/bueltge/WP-Image-Resizer/issues) page of this git. :)
+
+#This Wiki is an open ToDo to my side; today im so tired for the doc :(
+
 
 ## Usage
 ```
