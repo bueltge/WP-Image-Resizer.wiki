@@ -28,7 +28,9 @@ Default: false
 Return image URL if single is set to `true` or not set.
 
 Otherwise return `array()` containing
-
-* [0] => url
-* [1] => width
-* [2] => height
+```
+array
+	[0] => (string) url
+	[1] => (int) width
+	[2] => (int) height
+```
