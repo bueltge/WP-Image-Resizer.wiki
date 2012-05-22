@@ -1,3 +1,45 @@
+## Retrieve an image to represent an url on the fly
+```
+	/**
+	 * Retrieve an image to represent an url on the fly
+	 * 
+	 * @param   $args  Array with
+	 *          url    => path to the image
+	 *          width  => 
+	 *          height => Optional
+	 *          crop   => Optional, Whether to crop image or resize. | default is FALSE 
+	 *          single => Optional, true for single url on return $image, false for Array | default is TRUE
+	 * @return  $image Array with url, width, height
+	 */
+	wp_img_resizer_src( $args = '' )
+```
+
+@ToDo
+
+## Get an HTML img element representing an image url
+```
+	/**
+	 * Get an HTML img element representing an image url
+	 * 
+	 * @param   $args  Array with
+	 *          url    => path to the image
+	 *          width  => 
+	 *          height => Optional
+	 *          crop   => Optional, Whether to crop image or resize. | default is FALSE 
+	 *          single => Optional, true for single url on return $image, false for Array | default is TRUE
+	 *          echo   => Optional, true for echo the html, false for an return | default is true
+	 * @param   $attr  Array for attributes of html in img-tag
+	 *          src    =>
+	 *          class  =>
+	 *          alt    =>
+	 *          title  =>
+	 * @return  $image Array with url, width, height
+	 */
+	wp_img_resizer( $args = '', $attr = '' )
+```
+
+@ToDo
+
 ## Return img-Tag for thumbnails on single posts
 ```
 	/**
