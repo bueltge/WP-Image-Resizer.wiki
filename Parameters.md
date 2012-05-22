@@ -1,5 +1,7 @@
-
-## `aq_resize( $url, $width, $height = NULL, $crop = NULL, $single = TRUE )`
+## Aqua Resizer
+```
+aq_resize( $url, $width, $height = NULL, $crop = NULL, $single = TRUE )
+```
 
 #### `$url`
 
