@@ -1,3 +1,10 @@
+### Get Image on single post, if Thumbnail is assigned
+Put this in the `single.php` file of your theme or an template part, there are used in the single.php, like `content-single.php`
+
+```
+<?php wp_img_resizer_single( 200 ); ?>
+```
+
 ### Example 1
 Put this in the single.php file
 
