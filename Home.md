@@ -6,45 +6,23 @@ If you have issues, questions and feedbacks, please use the [Issues](https://git
 
 
 ## Usage
+You can use the solution as plugin or include the functions in your theme.
+
+### As Plugin
+Install the plugin and activate in backend. After activation you can use all functions.
+
+### In your theme
+Include the the file with follow syntax in your `functions.php` of your theme and now you can also use the functions. 
 ```
-<?php aq_resize( $url, $width, $height, $crop, $single ) ?>
+require_once( 'aq_resizer.php' );
 ```
 
-## Parameters
-#### `$url`
-
-(str)(required) - The image URL you want to resize/crop. Note: Must be uploaded through WordPress.
-Default: none
-
-#### `$width`
-(integer)(required) - The width to be resized into in pixels.
-Default: none
-
-#### `$height`
-(integer)(optional) - The height to be resized into in pixels.
-Default: null
-
-#### `$crop`
-(boolean)(optional) - Crop the image or not. False - Soft proportional crop mode ; True - Hard crop mode..
-Default: false
-
-#### `$single`
-(boolean)(optional) True - Return an array containing url, width, and height. False - return url.
-Default: false
-
-## Return
-Return image URL if single is set to true or not set.
-
-Otherwise return array() containing
-
-* [0] => url
-* [1] => width
-* [2] => height
+Now you can use the different functions.
 
 ## Examples
 I have included several usage samples [on this page](https://github.com/sy4mil/Aqua-Resizer/wiki/Examples). More will be included soon
 
-## Future plans
+## Future plans, maybe
 - Ability to choose "quality" of the resized images (jpeg only)
-- Define custom cache path (currently uses default WP upload directory)
+- Define custom cache path (currently uses default WP upload directory) or use transient API
 - Custom suffix
