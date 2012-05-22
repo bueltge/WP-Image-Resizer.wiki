@@ -12,7 +12,7 @@ Install the plugin and activate in backend. After activation you can use all fun
 1. Activate the plugin through the 'Plugins' menu in WordPress
 
 ### In your theme
-Include the the file with follow syntax in your `functions.php` of your theme and now you can also use the functions. 
+Include the file with follow syntax in your `functions.php` of your theme and then you can also use the functions. 
 ```
 require_once( 'aq_resizer.php' );
 ```
