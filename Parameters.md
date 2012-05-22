@@ -1,3 +1,18 @@
+## Return img-Tag for thumbnails on single posts
+```
+	/**
+	 * Helper function to get an img-tag with the thumbnail image on single post
+	 * 
+	 * @param   $width  Integer value for width of the croped image
+	 * @param   $height Integer Optional, value for the height of the croped image
+	 * @param   $size   String  Optional, Value for the original image size
+	 * @return  String, img-Tag with values of the croped image
+	 */
+	 wp_img_resizer_single( $width = '', $height = '', $size = 'full' )
+```
+
+@todo
+
 ## Aqua Resizer
 ```
 	/**
