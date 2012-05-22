@@ -1,6 +1,15 @@
 ## Aqua Resizer
 ```
-aq_resize( $url, $width, $height = NULL, $crop = NULL, $single = TRUE )
+	/**
+	 * Aqua Resizer
+	 * 
+	 * @param string $url - (required) must be uploaded using wp media uploader
+	 * @param int $width - (required)
+	 * @param int $height - (optional)
+	 * @param bool $crop - (optional) default to soft crop
+	 * @param bool $single - (optional) returns an array if false
+	 */
+	aq_resize( $url, $width, $height = NULL, $crop = NULL, $single = TRUE )
 ```
 
 #### Params
