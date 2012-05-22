@@ -3,28 +3,29 @@
 aq_resize( $url, $width, $height = NULL, $crop = NULL, $single = TRUE )
 ```
 
-#### `$url`
+#### Params
+**`$url`**
 
 (str)(required) - The image URL you want to resize/crop. Note: Must be uploaded through WordPress.
 Default: none
 
-#### `$width`
+** `$width` **
 (integer)(required) - The width to be resized into in pixels.
 Default: none
 
-#### `$height`
+** `$height` **
 (integer)(optional) - The height to be resized into in pixels.
 Default: null
 
-#### `$crop`
+** `$crop` **
 (boolean)(optional) - Crop the image or not. False - Soft proportional crop mode ; True - Hard crop mode..
 Default: false
 
-#### `$single`
+** `$single` **
 (boolean)(optional) True - Return an array containing url, width, and height. False - return url.
 Default: false
 
-## Return
+#### Return
 Return image URL if single is set to true or not set.
 
 Otherwise return array() containing
