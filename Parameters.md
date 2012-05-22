@@ -25,9 +25,9 @@ Default: false
 Default: false
 
 #### Return
-Return image URL if single is set to true or not set.
+Return image URL if single is set to `true` or not set.
 
-Otherwise return array() containing
+Otherwise return `array()` containing
 
 * [0] => url
 * [1] => width
