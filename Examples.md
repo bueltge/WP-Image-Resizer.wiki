@@ -59,8 +59,7 @@ wp_img_resizer_gallery( $attr )
 ```
 
 ## Example 4: Output an gallery
-If you want to output a gallery, or a slider from a post.
-Let's say you're using this in a file called `format-gallery.php`
+If you want to output a gallery, or a slider from a post in custom source, follow the example below on this example or use the functions on the example above.
 
 ```
 <?php
