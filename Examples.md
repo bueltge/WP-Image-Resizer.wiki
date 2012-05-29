@@ -53,6 +53,8 @@ The follow params are possibility:
 	'width'      => '',
 	'height'     => NULL,
 ```
+If you are use an resized image, there are bigger as the thumbnail, then use also the param `thumbnail` with an bigger format, like `full`. Its important, then the resizer use this image for create an new format with your custom width.
+
 You can use this in the array `$attrs` of the function or inside the shortcode.
 ```
 wp_img_resizer_gallery( $attr )
