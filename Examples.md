@@ -81,9 +81,9 @@ $attachments = get_posts( $args );
 <?php
 if ($attachments) {
 	foreach ($attachments as $attachment) {
-		$attachment_url = wp_get_attachment_url($attachment->ID , 'full');
-		$image = aq_resize($attachment_url, 600, 350, false); //resize & retain image proportions (soft crop)
-		echo '<div class="slide"><img src="'.$image.'"/></div>';
+		$attachment_url = wp_get_attachment_url( $attachment->ID , 'full' );
+		$image = aq_resize( $attachment_url, 600, 350, FALSE ); //resize & retain image proportions (soft crop)
+		echo '<div class="slide"><img src="' . $image . '"/></div>';
 	}	
 }
 ?>
