@@ -6,6 +6,7 @@ Put this in the `single.php` file of your theme or an template part, there are u
 ```
 
 ## Example 2: Also an return of the tumbnail
+An example for more felxibility and custom source for your requirements
 Put this in the `single.php` file
 
 ```
@@ -25,6 +26,39 @@ $image   = aq_resize( $img_url, 560, 310, true ); //resize & crop the image
 ```
 
 ## Example 3: Output an gallery
+Output an Gallery in WordPress Core Style with an shortcode `[resizer_gallery width='200']`
+Put this Shortcode in the content of posts or pages and ready. Only the width-param is an required value.
+
+Also you can use this function for shortcode inside the templates.
+```
+<?php
+echo do_shortcode( "[resizer_gallery width='200']" );
+?>
+```
+
+The follow params are possibility:
+```
+	// standard, also in WP Core
+	'order'      => 'ASC',
+	'orderby'    => 'menu_order ID',
+	'id'         => $post->ID,
+	'itemtag'    => 'dl',
+	'icontag'    => 'dt',
+	'captiontag' => 'dd',
+	'columns'    => 3,
+	'size'       => 'thumbnail',
+	'include'    => '',
+	'exclude'    => '',
+	// new for resizer
+	'width'      => '',
+	'height'     => NULL,
+```
+You can use this in the array `$attrs` of the function or inside the shortcode.
+```
+wp_img_resizer_gallery( $attr )
+```
+
+## Example 4: Output an gallery
 If you want to output a gallery, or a slider from a post.
 Let's say you're using this in a file called `format-gallery.php`
 
