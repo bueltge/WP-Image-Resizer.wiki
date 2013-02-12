@@ -5,6 +5,9 @@ If you have issues, questions and feedbacks, please use the [Issues](https://git
 ## Usage
 You can use the solution as plugin or include the functions in your theme.
 
+#### Important Note
+This function will only work with local images from your server. Resizing images from external URLs isn't supported. It is just too slow, especially if the WP_HTTP API fails and times-out. No one wants to experience a slow site. I'm sure there would also be some security risks involved also, so I simply haven't tried to get it to work.
+
 ### As Plugin
 Install the plugin and activate in backend. After activation you can use all functions.
 
