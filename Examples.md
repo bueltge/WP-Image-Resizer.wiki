@@ -13,12 +13,12 @@ Put this in the `single.php` file
 <?php
 $thumb   = get_post_thumbnail_id();
 $img_url = wp_get_attachment_url( $thumb,'full' ); //get full URL to image (use "large" or "medium" if the images too big)
-$image   = aq_resize( $img_url, 560, 310, true ); //resize & crop the image
+$image   = aq_resize( $img_url, 560, 310, TRUE ); //resize & crop the image
 ?>
 
-<article <?php post_class()?> id="post-<?php the_ID(); ?>">
+<article <?php post_class(); ?> id="post-<?php the_ID(); ?>">
 
-	<?php if($image) : ?>
+	<?php if ( $image ) : ?>
 		<img src="<?php echo $image ?>"/>
 	<?php endif; ?>
 	
@@ -37,7 +37,7 @@ echo do_shortcode( "[resizer_gallery width='200']" );
 ```
 
 The follow params are possibility:
-```
+```php
 	// standard, also in WP Core
 	'order'      => 'ASC',
 	'orderby'    => 'menu_order ID',
@@ -56,14 +56,14 @@ The follow params are possibility:
 If you are use an resized image, there are bigger as the thumbnail, then use also the param `thumbnail` with an bigger format, like `full`. Its important, then the resizer use this image for create an new format with your custom width.
 
 You can use this in the array `$attrs` of the function or inside the shortcode.
-```
+```php
 wp_img_resizer_gallery( $attr )
 ```
 
 ## Example 4: Output an gallery
 If you want to output a gallery, or a slider from a post in custom source, follow the example below on this example or use the functions on the example above.
 
-```
+```php
 <?php
 
 $args = array(
@@ -72,7 +72,7 @@ $args = array(
 	'post_parent'    => $post->ID,
 	'post_mime_type' => 'image',
 	'post_status'    => null,
-	'orderby'		 => 'menu_order',
+	'orderby'        => 'menu_order',
 	'numberposts'    => -1,
 );
 $attachments = get_posts( $args );
