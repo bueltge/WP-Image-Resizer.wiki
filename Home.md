@@ -22,6 +22,9 @@ Now you can use the different functions.
 ## Examples
 I have included several usage samples [on this page](https://github.com/bueltge/WP-Image-Resizer/wiki/Examples). More will be included soon
 
+## Parameters
+See all parameters and a description to the different function [on this page](https://github.com/bueltge/WP-Image-Resizer/wiki/Parameters).
+
 ## Future plans, maybe
 * Ability to choose "quality" of the resized images (jpeg only)
 * Define custom cache path (currently uses default WP upload directory) or use transient API
