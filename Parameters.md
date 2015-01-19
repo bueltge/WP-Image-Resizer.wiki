@@ -59,17 +59,20 @@
 ```
 	/**
 	 * Aqua Resizer
-	 * 
-	 * @param string $url - (required) must be uploaded using wp media uploader
-	 * @param int $width - (required)
-	 * @param int $height - (optional)
-	 * @param bool $crop - (optional) default to soft crop
-	 * @param bool $single - (optional) returns an array if false
+	 *
+	 * @param string $url    - (required) must be uploaded using wp media uploader
+	 * @param int    $width  - (required)
+	 * @param int    $height - (optional)
+	 * @param bool   $crop   - (optional) default to soft crop
+	 * @param bool   $retina - (optional) default to no double of width and height
+	 * @param bool   $single - (optional) returns an array if false
+	 *
+	 * @return array|string|WP_Error
 	 */
-	aq_resize( $url, $width, $height = NULL, $crop = NULL, $single = TRUE )
+	aq_resize( $url, $width = NULL, $height = NULL, $crop = NULL, $retina = FALSE, $single = TRUE )
 ```
 
-#### Params
+#### Parameters
 * `$url`
 (str)(required) - The image URL you want to resize/crop. Note: Must be uploaded through WordPress.
 Default: none
@@ -85,6 +88,10 @@ Default: null
 * `$crop`
 (boolean)(optional) - Crop the image or not. False - Soft proportional crop mode ; True - Hard crop mode..
 Default: false
+
+* `$retina`
+(boolean)(optional) - Retina Support. False - no double of width and height. True - double of width and height.
+Default to no double of width and height.
 
 * `$single`
 (boolean)(optional) True - Return an array containing url, width, and height. False - return url.
