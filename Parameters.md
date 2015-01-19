@@ -2,19 +2,19 @@
 ```
 	/**
 	 * Retrieve an image to represent an url on the fly
-	 * 
-	 * @param   $args  Array with
-	 *          url    => path to the image
-	 *          width  => 
-	 *          height => Optional
-	 *          crop   => Optional, Whether to crop image or resize. | default is FALSE 
-	 *          single => Optional, true for single url on return $image, false for Array | default is TRUE
-	 * @return  $image Array with url, width, height
+	 *
+	 * @param  array $args Array with
+	 *                     url    => path to the image
+	 *                     width  => Optional, Width of image result, Use on default the settings values
+	 *                     height => Optional, Height of image
+	 *                     crop   => Optional, Whether to crop image or resize. | default is FALSE
+	 *                     retina => Optional boolean for creating images that are double the width and height. | default is FALSE
+	 *                     single => Optional, true for single url on return $image, false for Array | default is TRUE
+	 *
+	 * @return array|string $image Array with url, width, height
 	 */
-	wp_img_resizer_src( $args = '' )
+	wp_img_resizer_src( $args = array() )
 ```
-
-@ToDo
 
 ## Get an HTML img element representing an image url
 ```
