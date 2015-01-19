@@ -20,40 +20,40 @@
 ```
 	/**
 	 * Get an HTML img element representing an image url
-	 * 
-	 * @param   $args  Array with
-	 *          url    => path to the image
-	 *          width  => 
-	 *          height => Optional
-	 *          crop   => Optional, Whether to crop image or resize. | default is FALSE 
-	 *          single => Optional, true for single url on return $image, false for Array | default is TRUE
-	 *          echo   => Optional, true for echo the html, false for an return | default is true
-	 * @param   $attr  Array for attributes of html in img-tag
-	 *          src    =>
-	 *          class  =>
-	 *          alt    =>
-	 *          title  =>
-	 * @return  $image Array with url, width, height
+	 *
+	 * @param Array|string $args Array with
+	 *                           url    => path to the image
+	 *                           width  => Optional, the width of image | default is the settings of WP
+	 *                           height => Optional
+	 *                           crop   => Optional, Whether to crop image or resize. | default is FALSE
+	 *                           retina => Optional boolean for creating images that are double the width and height. | default is FALSE
+	 *                           single => Optional, true for single url on return $image, false for Array | default is TRUE
+	 *                           echo   => Optional, true for echo the html, false for an return | default is true
+	 * @param Array|string $attr Array for attributes of html in img-tag
+	 *                           src    =>
+	 *                           class  =>
+	 *                           alt    =>
+	 *                           title  =>
+	 *
+	 * @return string $image Array with url, width, height
 	 */
 	wp_img_resizer( $args = '', $attr = '' )
 ```
-
-@ToDo
 
 ## Return img-Tag for thumbnails on single posts
 ```
 	/**
 	 * Helper function to get an img-tag with the thumbnail image on single post
-	 * 
-	 * @param   $width  Integer value for width of the croped image
-	 * @param   $height Integer Optional, value for the height of the croped image
-	 * @param   $size   String  Optional, Value for the original image size
-	 * @return  String, img-Tag with values of the croped image
+	 *
+	 * @param int|string $width  Integer Value for width of the cropped image
+	 * @param            $height Integer Optional, value for the height of the cropped image
+	 * @param            $size   String  Optional, Value for the original image size
+	 * @param            $retina Boolean Optional, Do you will use for retina, double size
+	 *
+	 * @return String , img-Tag with values of the cropped image
 	 */
-	 wp_img_resizer_single( $width = '', $height = '', $size = 'full' )
+	wp_img_resizer_single( $width = '', $height = NULL, $size = 'full', $retina = FALSE )
 ```
-
-@todo
 
 ## Aqua Resizer
 ```
