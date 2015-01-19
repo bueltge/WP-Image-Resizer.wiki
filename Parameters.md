@@ -1,5 +1,5 @@
 ## Retrieve an image to represent an url on the fly
-```
+```php
 	/**
 	 * Retrieve an image to represent an url on the fly
 	 *
@@ -17,7 +17,7 @@
 ```
 
 ## Get an HTML img element representing an image url
-```
+```php
 	/**
 	 * Get an HTML img element representing an image url
 	 *
@@ -41,7 +41,7 @@
 ```
 
 ## Return img-Tag for thumbnails on single posts
-```
+```php
 	/**
 	 * Helper function to get an img-tag with the thumbnail image on single post
 	 *
@@ -56,7 +56,7 @@
 ```
 
 ## Aqua Resizer
-```
+```php
 	/**
 	 * Aqua Resizer
 	 *
