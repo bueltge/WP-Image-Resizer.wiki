@@ -1,7 +1,7 @@
-## Example 1: Get Image on single post, if Thumbnail is assigned
-Put this in the `single.php` file of your theme or an template part, there are used in the single.php, like `content-single.php`
+## Example 1: Get Image on a single post, if Thumbnail is assigned
+Put this in the `single.php` file of your theme or a template part, there are used in the single.php, like `content-single.php`
 
-```
+```php
 <?php wp_img_resizer_single( 200 ); ?>
 ```
 
@@ -9,7 +9,7 @@ Put this in the `single.php` file of your theme or an template part, there are u
 An example for more felxibility and custom source for your requirements
 Put this in the `single.php` file
 
-```
+```php
 <?php
 $thumb   = get_post_thumbnail_id();
 $img_url = wp_get_attachment_url( $thumb,'full' ); //get full URL to image (use "large" or "medium" if the images too big)
@@ -30,7 +30,7 @@ Output an Gallery in WordPress Core Style with an shortcode `[resizer_gallery wi
 Put this Shortcode in the content of posts or pages and ready. Only the width-param is an required value.
 
 Also you can use this function for shortcode inside the templates.
-```
+```php
 <?php
 echo do_shortcode( "[resizer_gallery width='200']" );
 ?>
